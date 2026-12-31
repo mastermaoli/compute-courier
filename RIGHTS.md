@@ -1,5 +1,5 @@
-# Rights and assets
+# License and rights
 
-This repository contains the source code that reconstructs the editable Blender scene for The Compute Courier. No open-source license has yet been selected. Publication does not grant additional permission to redistribute or relicense the code, character, artwork, film, or soundtrack.
+The Python source code in this repository is licensed under the MIT License in [LICENSE](LICENSE). It may be copied, modified, redistributed and used commercially subject to that license's terms. The license does not grant any rights to the Maoli name, brand identity or marks, and does not authorize implying endorsement by the creator.
 
-The Maoli character and its visual identity, the film, and its soundtrack retain their existing rights. Included Python scripts generate scene geometry, motion, camera, lights, and shaders locally; no external models, original avatar images, fonts, credentials, render caches, audio files, or Blender binaries are included. Blender and Python are separately obtained dependencies under their own terms.
+The original avatar artwork, separately produced film, soundtrack and other audiovisual assets are not included in this source-code license; their existing rights are reserved. The source contains procedural character geometry, which is part of the MIT-licensed code. No external meshes, original avatar files, font files, credentials, render caches, audio files, or Blender binaries are included. Blender and Python are separately obtained dependencies under their own terms.

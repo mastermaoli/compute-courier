@@ -23,6 +23,6 @@ Keep the extracted folder name `compute-courier` for these commands. Omit `--wir
 
 The scene has 16 camera markers over 1,248 frames. This example renders one frame. To render more, use Blender’s normal animation controls. The final film also has a separate caption, counter, title and audio pass. Those layers and the film itself are excluded. Floating-point differences across devices can change pixels. Other Blender versions are untested.
 
-See RIGHTS.md before reuse.
+The Python source code is MIT-licensed. See [LICENSE](LICENSE) and [RIGHTS.md](RIGHTS.md) for the distinction between code, branding, and audiovisual assets.
 
 Production notes: [PRODUCTION.md](PRODUCTION.md).
